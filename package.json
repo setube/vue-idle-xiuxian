@@ -36,7 +36,7 @@
     "@types/crypto-js": "^4.2.2",
     "@types/file-saver": "^2.0.7",
     "@types/node": "^26.6.11",
-    "@vitejs/plugin-vue": "^6.0.11",
+    "@vitejs/plugin-vue": "^6.1.1",
     "fake-indexeddb": "^6.2.8",
     "typescript": "^6.0.0",
     "unplugin-auto-import": "^21.1.0",
